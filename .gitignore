@@ -1,0 +1,25 @@
+# Legacy React/Node folders (excluded from clean Streamlit repo)
+backend/
+frontend/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+.pytest_cache/
+
+# Environment files
+.env
+
+# Runtime / generated artifacts
+output/
+ai_status.json
+AI_Driving_Copilot_Project_Changes.pdf
+generate_pdf_report.py
+
+# OS
+.DS_Store
+Thumbs.db
